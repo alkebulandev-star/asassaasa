@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Nestling">
+  <rect width="192" height="192" rx="44" fill="#FBF7F0"/>
+  <!-- egg resting in the nest -->
+  <ellipse cx="96" cy="82" rx="25" ry="29" fill="#E2A23D"/>
+  <ellipse cx="88" cy="72" rx="7" ry="9" fill="#F2C879" opacity="0.75"/>
+  <!-- nest / cupped, protecting hands -->
+  <path d="M38 94 C38 132 70 152 96 152 C122 152 154 132 154 94"
+        fill="none" stroke="#3E5F4B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M52 104 C58 128 78 140 96 140 C114 140 134 128 140 104"
+        fill="none" stroke="#7BA88C" stroke-width="12" stroke-linecap="round"/>
+</svg>

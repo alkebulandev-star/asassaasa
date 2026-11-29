@@ -1,0 +1,18 @@
+{
+  "name": "Nestling — every baby, safe in the nest",
+  "short_name": "Nestling",
+  "description": "Warm, offline-first baby and pregnancy care for Nigerian mothers — track feeds, sleep and vaccines, check danger signs, and ask Mama’s Help in your own language.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7F0",
+  "theme_color": "#5E8A6F",
+  "lang": "en",
+  "categories": ["health", "medical", "parenting"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
